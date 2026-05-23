@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Hasnain — Ad Creative & Graphic Designer for eCommerce Brands</title>
+<meta name="description" content="Muhammad Hasnain is a Graphic Designer with 4+ years of experience crafting scroll-stopping Facebook & Instagram ad creatives for eCommerce brands. 100% Job Success on Upwork. 100+ Projects Delivered.">
+<meta name="keywords" content="graphic designer, ad creative designer, Facebook ads, Instagram ads, eCommerce design, brand identity, social media design, Upwork, Muhammad Hasnain">
+<meta name="author" content="Muhammad Hasnain">
+<meta property="og:title" content="Muhammad Hasnain — Ad Creative & Graphic Designer">
+<meta property="og:description" content="Scroll-stopping Facebook & Instagram ad creatives for eCommerce brands. 100% Job Success on Upwork.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --black: #0a0a0a;
+    --white: #f5f2ee;
+    --cream: #f0ebe3;
+    --gold: #c9a84c;
+    --gold-light: #e8d5a0;
+    --rust: #b8441a;
+    --muted: #7a7267;
+    --border: rgba(201,168,76,0.25);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 4vw;
+    border-bottom: 0.5px solid var(--border);
+    background: rgba(10,10,10,0.88);
+    backdrop-filter: blur(12px);
+  }
+  .nav-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.5rem;
+    letter-spacing: 0.08em;
+    color: var(--gold);
+    text-decoration: none;
+  }
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+  .nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 80px;
+  }
+  .hero-left {
+    padding: 7vw 4vw 7vw 8vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+  }
+  .hero-left::after {
+    content: '';
+    position: absolute;
+    top: 0; right: 0;
+    width: 0.5px;
+    height: 100%;
+    background: linear-gradient(to bottom, transparent, var(--border), transparent);
+  }
+  .eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .eyebrow::before {
+    content: '';
+    display: inline-block;
+    width: 2rem;
+    height: 0.5px;
+    background: var(--gold);
+  }
+  h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+    line-height: 1.1;
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+  }
+  h1 em {
+    font-style: italic;
+    color: var(--gold);
+  }
+  .hero-sub {
+    font-size: 1.05rem;
+    color: rgba(245,242,238,0.65);
+    max-width: 480px;
+    margin-bottom: 3rem;
+    font-weight: 300;
+  }
+  .hero-ctas {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .btn-primary {
+    background: var(--gold);
+    color: var(--black);
+    padding: 0.85rem 2rem;
+    border: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
+  .btn-outline {
+    background: transparent;
+    color: var(--white);
+    padding: 0.85rem 2rem;
+    border: 0.5px solid rgba(245,242,238,0.35);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+  .hero-right {
+    padding: 7vw 8vw 7vw 4vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--border);
+    border: 0.5px solid var(--border);
+    margin-bottom: 3rem;
+  }
+  .stat-item {
+    background: var(--black);
+    padding: 2rem 1.5rem;
+    position: relative;
+  }
+  .stat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3.5rem;
+    letter-spacing: 0.03em;
+    color: var(--gold);
+    line-height: 1;
+    display: block;
+  }
+  .stat-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 0.35rem;
+  }
+  .tagline-block {
+    border-left: 2px solid var(--gold);
+    padding-left: 1.5rem;
+  }
+  .tagline-block p {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: rgba(245,242,238,0.8);
+    line-height: 1.5;
+  }
+  .tagline-block cite {
+    display: block;
+    margin-top: 0.75rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-style: normal;
+  }
+
+  /* ── SECTIONS ── */
+  section { padding: 6rem 8vw; }
+  .section-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.75rem;
+  }
+  h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 1rem;
+  }
+  h2 em { font-style: italic; color: var(--gold); }
+
+  /* ── ABOUT ── */
+  #about {
+    background: #0f0e0c;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 5rem;
+    align-items: start;
+  }
+  #about .about-text p {
+    color: rgba(245,242,238,0.75);
+    font-weight: 300;
+    margin-bottom: 1.25rem;
+  }
+  #about .about-text p strong { color: var(--white); font-weight: 500; }
+  .tools-row {
+    margin-top: 2.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+  .tool-badge {
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.4rem 0.9rem;
+    border: 0.5px solid var(--border);
+    color: var(--gold-light);
+  }
+  .about-sidebar h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+    color: var(--white);
+  }
+  .process-list { list-style: none; }
+  .process-list li {
+    display: grid;
+    grid-template-columns: 2.5rem 1fr;
+    gap: 1rem;
+    padding: 1.25rem 0;
+    border-bottom: 0.5px solid var(--border);
+    align-items: start;
+  }
+  .process-list li:first-child { border-top: 0.5px solid var(--border); }
+  .process-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.4rem;
+    color: var(--gold);
+    opacity: 0.5;
+    line-height: 1.3;
+  }
+  .process-list li p { color: rgba(245,242,238,0.65); font-size: 0.9rem; font-weight: 300; margin-top: 0.2rem; }
+  .process-list li strong { color: var(--white); font-size: 0.9rem; display: block; }
+
+  /* ── SERVICES ── */
+  #services { background: var(--black); }
+  #services > .section-label, #services > h2 { max-width: 600px; }
+  #services > p { max-width: 560px; color: var(--muted); margin-bottom: 3rem; font-weight: 300; }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1px;
+    background: var(--border);
+    border: 0.5px solid var(--border);
+  }
+  .service-card {
+    background: var(--black);
+    padding: 2.25rem 2rem;
+    transition: background 0.2s;
+    cursor: default;
+  }
+  .service-card:hover { background: #141210; }
+  .service-icon {
+    font-size: 1.4rem;
+    margin-bottom: 1.25rem;
+    opacity: 0.7;
+  }
+  .service-card h3 {
+    font-size: 1.05rem;
+    font-weight: 500;
+    margin-bottom: 0.6rem;
+    color: var(--white);
+  }
+  .service-card p { font-size: 0.875rem; color: var(--muted); font-weight: 300; line-height: 1.6; }
+  .service-highlight { border-top: 2px solid var(--gold) !important; }
+
+  /* ── PROOF ── */
+  #proof {
+    background: #0f0e0c;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+  .proof-numbers { }
+  .big-number {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 0;
+    border-bottom: 0.5px solid var(--border);
+  }
+  .big-number:first-child { padding-top: 0; }
+  .big-number .num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 5rem;
+    color: var(--gold);
+    line-height: 1;
+  }
+  .big-number .desc { font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  .proof-testimonials h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+  }
+  .testimonial {
+    background: rgba(201,168,76,0.04);
+    border: 0.5px solid var(--border);
+    padding: 1.75rem;
+    margin-bottom: 1rem;
+  }
+  .testimonial p {
+    font-size: 0.9rem;
+    color: rgba(245,242,238,0.75);
+    font-style: italic;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    font-weight: 300;
+  }
+  .testimonial-author { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); }
+
+  /* ── CTA ── */
+  #contact {
+    background: var(--gold);
+    text-align: center;
+    padding: 6rem 8vw;
+  }
+  #contact .section-label { color: rgba(10,10,10,0.55); }
+  #contact h2 { color: var(--black); }
+  #contact h2 em { color: var(--rust); }
+  #contact p { color: rgba(10,10,10,0.7); max-width: 520px; margin: 1rem auto 2.5rem; font-weight: 300; }
+  .btn-dark {
+    background: var(--black);
+    color: var(--gold);
+    padding: 1rem 2.5rem;
+    border: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.2s;
+  }
+  .btn-dark:hover { background: #1a1816; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--black);
+    padding: 2.5rem 8vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 0.5px solid var(--border);
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  footer p { font-size: 0.78rem; color: var(--muted); }
+  footer a { color: var(--gold); text-decoration: none; }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .fade-up { animation: fadeUp 0.8s cubic-bezier(0.22,1,0.36,1) both; }
+  .delay-1 { animation-delay: 0.15s; }
+  .delay-2 { animation-delay: 0.3s; }
+  .delay-3 { animation-delay: 0.45s; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-left { padding: 4rem 6vw 2rem; }
+    .hero-left::after { display: none; }
+    .hero-right { padding: 2rem 6vw 4rem; }
+    #about { grid-template-columns: 1fr; gap: 3rem; padding: 4rem 6vw; }
+    #proof { grid-template-columns: 1fr; gap: 3rem; }
+    nav { padding: 1rem 5vw; }
+    .nav-links { display: none; }
+    section { padding: 4rem 6vw; }
+    footer { flex-direction: column; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">MH</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#proof">Results</a></li>
+    <li><a href="#contact">Hire Me</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-left">
+    <p class="eyebrow fade-up">Graphic & Ad Creative Designer</p>
+    <h1 class="fade-up delay-1">Visuals that <em>convert,</em> not just impress.</h1>
+    <p class="hero-sub fade-up delay-2">Most ads fail because the creative doesn't stop anyone. I design Facebook & Instagram ad creatives that make your audience pause, click, and buy.</p>
+    <div class="hero-ctas fade-up delay-3">
+      <a href="#contact" class="btn-primary">Start a Project</a>
+      <a href="#services" class="btn-outline">View Services</a>
+    </div>
+  </div>
+  <div class="hero-right fade-up delay-2">
+    <div class="stat-grid">
+      <div class="stat-item">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">Job Success on Upwork</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">100+</span>
+        <span class="stat-label">Projects Delivered</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">60+</span>
+        <span class="stat-label">Five‑Star Reviews</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">4+</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+    </div>
+    <div class="tagline-block">
+      <p>"The difference between an ad that scrolls past and one that converts is the creative — and that's exactly what I build."</p>
+      <cite>— Muhammad Hasnain</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-text">
+    <p class="section-label">About Me</p>
+    <h2>Designer who thinks <em>in results.</em></h2>
+    <p>I'm a Graphic Designer with <strong>4+ years of experience</strong> helping eCommerce brands, marketing agencies, and growing businesses create visuals that don't just look good — they <strong>perform</strong>.</p>
+    <p>With a verified track record on Upwork, I bring clarity and strategy to every design brief. I ask the right questions upfront so revisions stay minimal, delivery stays fast, and the final result actually serves your business.</p>
+    <p>Clients come back not just because the designs are sharp — but because <strong>the process is easy.</strong></p>
+    <div class="tools-row">
+      <span class="tool-badge">Adobe Photoshop</span>
+      <span class="tool-badge">Adobe Illustrator</span>
+      <span class="tool-badge">Figma</span>
+      <span class="tool-badge">Canva Pro</span>
+      <span class="tool-badge">Midjourney</span>
+      <span class="tool-badge">Leonardo AI</span>
+    </div>
+  </div>
+  <div class="about-sidebar">
+    <h3>How I Work</h3>
+    <ul class="process-list">
+      <li>
+        <span class="process-num">01</span>
+        <div>
+          <strong>Discovery Call</strong>
+          <p>I understand your audience, your goal, and your brand — not just the brief.</p>
+        </div>
+      </li>
+      <li>
+        <span class="process-num">02</span>
+        <div>
+          <strong>Strategy First</strong>
+          <p>Every design decision is tied to performance — what stops the scroll, what drives action.</p>
+        </div>
+      </li>
+      <li>
+        <span class="process-num">03</span>
+        <div>
+          <strong>Fast Turnaround</strong>
+          <p>Clear brief upfront means fewer revisions and a faster path to ready-to-publish.</p>
+        </div>
+      </li>
+      <li>
+        <span class="process-num">04</span>
+        <div>
+          <strong>Delivered & Done Right</strong>
+          <p>All files organised, export-ready, and yours to use across all channels.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <p class="section-label">What I Do</p>
+  <h2>Design services that <em>move</em> your brand forward.</h2>
+  <p>From scroll-stopping ad creatives to full brand identity systems — every service is built around one outcome: results for your business.</p>
+  <div class="services-grid">
+    <div class="service-card service-highlight">
+      <div class="service-icon">◈</div>
+      <h3>Facebook & Instagram Ad Creatives</h3>
+      <p>Scroll-stopping static and banner ads engineered for paid campaigns. Built to convert, not just look good in a feed.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">◇</div>
+      <h3>Brand Identity Design</h3>
+      <p>Logos, visual systems, color palettes, and brand guidelines that give your business a distinct, ownable look.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">◆</div>
+      <h3>Social Media Design</h3>
+      <p>Feed posts, stories, reels covers, and full content calendars tailored to your platform and audience.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">○</div>
+      <h3>Motion Graphics</h3>
+      <p>Animated ad creatives and promotional videos that add energy and attention-holding power to your campaigns.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">□</div>
+      <h3>Marketing & Print Materials</h3>
+      <p>Flyers, posters, brochures, and print-ready promotional materials for events, launches, and campaigns.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">△</div>
+      <h3>YouTube & Presentation Design</h3>
+      <p>Thumbnails, channel art, Canva templates, and pitch decks designed to look polished and professional.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF / RESULTS -->
+<section id="proof">
+  <div class="proof-numbers">
+    <p class="section-label">The Track Record</p>
+    <h2>Numbers that <em>speak.</em></h2>
+    <div class="big-number">
+      <span class="num">100%</span>
+      <span class="desc">Job Success Score on Upwork — verified</span>
+    </div>
+    <div class="big-number">
+      <span class="num">100+</span>
+      <span class="desc">Projects delivered across eCommerce, agencies & brands</span>
+    </div>
+    <div class="big-number">
+      <span class="num">60+</span>
+      <span class="desc">Five-star client reviews on Upwork</span>
+    </div>
+    <div class="big-number">
+      <span class="num">4+</span>
+      <span class="desc">Years of focused ad creative & brand design experience</span>
+    </div>
+  </div>
+  <div class="proof-testimonials">
+    <h3>What clients say</h3>
+    <div class="testimonial">
+      <p>"Hasnain delivered exactly what we needed — creatives that actually performed in our campaigns. The process was smooth and the turnaround was fast. Will definitely work together again."</p>
+      <span class="testimonial-author">⭐⭐⭐⭐⭐ — eCommerce Client, Upwork</span>
+    </div>
+    <div class="testimonial">
+      <p>"The ad creatives he produced for our brand were a level above what we'd seen before. He understood our audience and nailed the brief on the first try. Outstanding."</p>
+      <span class="testimonial-author">⭐⭐⭐⭐⭐ — Marketing Agency, Upwork</span>
+    </div>
+    <div class="testimonial">
+      <p>"Professional, creative, and incredibly easy to work with. He asks the right questions upfront and it shows in the results. 100% recommended."</p>
+      <span class="testimonial-author">⭐⭐⭐⭐⭐ — Brand Owner, Upwork</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / CTA -->
+<section id="contact">
+  <p class="section-label">Let's Work Together</p>
+  <h2>Your brand needs visuals that <em>convert.</em></h2>
+  <p>If your ads aren't stopping anyone, it's time to change that. DM me directly, connect on LinkedIn, or reach out on Upwork — let's talk about your project.</p>
+  <a href="https://www.linkedin.com/" class="btn-dark" target="_blank" rel="noopener">Get In Touch →</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Muhammad Hasnain. All rights reserved.</p>
+  <p><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> &nbsp;·&nbsp; Islamabad, Pakistan &nbsp;·&nbsp; Available for Freelance</p>
+</footer>
+
+<script>
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('section > *:not(.hero-left):not(.hero-right)').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(20px)';
+  el.style.transition = 'opacity 0.7s ease, transform 0.7s ease';
+  io.observe(el);
+});
+</script>
+</body>
+</html>
